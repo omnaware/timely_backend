@@ -1,0 +1,197 @@
+/* static/css/timetable_style.css */
+@page {
+    size: A4 landscape;
+    margin: 0.8cm;
+    /* Decent margin */
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 7pt;
+    /* Base font, slightly larger than previous attempt */
+    line-height: 1.15;
+    margin: 0;
+    padding: 0;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+}
+
+.page-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.header-block {
+    position: relative;
+    /* For absolute positioning of wef */
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.header-main div {
+    font-size: 8pt;
+    line-height: 1.2;
+    font-weight: bold;
+    /* Header text is bold */
+}
+
+.header-main div b {
+    /* In case you use <b> inside */
+    font-size: 9pt;
+}
+
+
+.wef-text {
+    position: absolute;
+    top: 0;
+    /* Align with top of header block */
+    right: 0;
+    /* Align to right of header block */
+    font-size: 7pt;
+    font-weight: normal;
+    /* Not bold in image */
+}
+
+.table-container {
+    width: 100%;
+    flex-grow: 1;
+    border: 1.5px solid black;
+    /* Outer border for the table itself */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-size: 6.5pt;
+    /* Table font, adjust for readability */
+    font-weight: bold;
+    /* All table text seems bold in the image */
+}
+
+th,
+td {
+    border: 0.75px solid black;
+    /* Internal cell borders */
+    padding: 1.5px 2px;
+    /* A bit more padding */
+    text-align: center;
+    vertical-align: middle;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    page-break-inside: avoid !important;
+    min-height: 18px;
+    /* Give rows a bit of height */
+}
+
+thead th {
+    background-color: #E7E6E6;
+    /* Light grey from image */
+    font-size: 7pt;
+    padding: 2px 2px;
+    white-space: nowrap;
+}
+
+/* Column widths (approximate from image) */
+.day-col {
+    width: 3.5%;
+}
+
+.sem-col {
+    width: 4.5%;
+}
+
+/* Remaining (100 - 3.5 - 4.5) = 92% / 7 slots = ~13.14% per slot */
+.slot-col {
+    width: 13.14%;
+}
+
+
+.day-cell {
+    font-size: 7.5pt;
+    /* MON, TUE slightly larger */
+    line-height: 1.0;
+    padding: 1px 0px !important;
+}
+
+.sem-cell {
+    font-size: 7.5pt;
+    /* 8TH, 6TH slightly larger */
+}
+
+.data-cell {
+    vertical-align: middle;
+    /* Most content is middle aligned */
+    font-size: 6pt;
+    /* Data cells slightly smaller */
+    line-height: 1.1;
+}
+
+.data-cell.empty-cell {
+    background-color: white;
+    /* Ensure empty cells are white */
+}
+
+
+.batch-entry {
+    padding: 0px;
+    margin: 0px;
+    line-height: 1.0;
+}
+
+.batch-separator {
+    border: 0;
+    border-top: 0.5px dotted #333;
+    /* Dotted line as in image */
+    margin: 1px auto;
+    padding: 0;
+    width: 90%;
+}
+
+.footer {
+    margin-top: 8px;
+    font-size: 6.5pt;
+    width: 100%;
+    font-weight: bold;
+    /* Footer text seems bold */
+}
+
+.faculty-list {
+    text-align: left;
+    margin-bottom: 12px;
+    /* More space before signatures */
+    line-height: 1.2;
+    padding-left: 2px;
+}
+
+.faculty-list b {
+    /* The "Name of Faculty:" part */
+    font-size: 7pt;
+}
+
+
+.signatures {
+    display: table;
+    width: 100%;
+    margin-top: 8px;
+    /* Space above signature text */
+}
+
+.signature-block {
+    display: table-cell;
+    font-size: 7pt;
+    padding-top: 15px;
+    /* Space for people to sign above the text */
+}
+
+.signature-block:first-child {
+    text-align: left;
+    padding-left: 2px;
+}
+
+.signature-block:last-child {
+    text-align: right;
+    padding-right: 2px;
+}

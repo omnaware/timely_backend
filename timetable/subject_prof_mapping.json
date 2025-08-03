@@ -1,0 +1,33 @@
+{
+  "Fourth": {
+    "Discrete Mathematics and Graph Theory": ["prof. Priya Taywade"],
+    "Data Structure and Program Design": ["prof. Ashmita Ghongade"],
+    "Database Managements Systems": ["prof. Chandan Sawarkar"],
+    "Computer Networks": ["prof. Nikita Vairagade"],
+    "Theory of Computation": ["prof. Vaishali Jikar"],
+    "System Programming": ["prof. Devendra Dandekar"],
+    "Data Structure and Program Design Lab": ["prof. Ashmita Ghongade"],
+    "Database Managements Systems Lab": ["prof. Chandan Sawarkar"],
+    "Computer Workshop-II (Python)": ["prof. Disha Deotale"],
+    "Internship": ["prof. Devendra Dandekar"]
+  },
+  "Sixth": {
+    "Compiler Design": ["prof. Vaishali Jikar"],
+    "Compiler Design -Lab": ["prof. Vaishali Jikar"],
+    "Elective-II": ["prof. Chandan Sawarkar"],
+    "Elective-III": ["prof. Devendra Dandekar"],
+    "Open Elective-I": [],
+    "Professional Skills Lab II": ["prof. Nikita Vairagade"],
+    "Hardware Lab": ["prof. Chandan Sawarkar"],
+    "Mini Project": ["prof. Devendra Dandekar"],
+    "Economics of IT Industry": ["prof. Ashmita Ghongade"]
+  },
+  "Eighth": {
+    "Industry Project/Project": [
+      "prof. Nikita Vairagade",
+      "prof. Disha Deotale"
+    ],
+    "Program Elective-VI MOOC": ["prof. Vaishali Jikar"],
+    "Program Elective-VII MOOC": ["prof. Devendra Dandekar"]
+  }
+}

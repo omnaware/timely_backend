@@ -1,0 +1,716 @@
+{
+  "Eighth": {
+    "Friday": {
+      "10:30-11:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Vaishali Jikar",
+        "subject": "Social Networks (Elective VI)"
+      },
+      "11:30-12:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Devendra Dandekar",
+        "subject": "Blockchain and its Applications (Elective VII)"
+      },
+      "12:30-13:30": {
+        "Batch1": {
+          "lecture_type": "Practical",
+          "professor": "prof. Nikita Vairagade",
+          "subject": "Industry Project/Project"
+        },
+        "Batch2": {
+          "lecture_type": "Practical",
+          "professor": "prof. Disha Deotale",
+          "subject": "Industry Project/Project"
+        }
+      },
+      "13:30-14:00": {
+        "batch": "All",
+        "lecture_type": "Recess",
+        "professor": "Recess",
+        "subject": "Recess"
+      }
+    },
+    "Monday": {
+      "10:30-11:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Vaishali Jikar",
+        "subject": "Social Networks (Elective VI)"
+      },
+      "11:30-12:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Devendra Dandekar",
+        "subject": "Blockchain and its Applications (Elective VII)"
+      },
+      "12:30-13:30": {
+        "Batch1": {
+          "lecture_type": "Practical",
+          "professor": "prof. Nikita Vairagade",
+          "subject": "Industry Project/Project"
+        },
+        "Batch2": {
+          "lecture_type": "Practical",
+          "professor": "prof. Disha Deotale",
+          "subject": "Industry Project/Project"
+        }
+      },
+      "13:30-14:00": {
+        "batch": "All",
+        "lecture_type": "Recess",
+        "professor": "Recess",
+        "subject": "Recess"
+      }
+    },
+    "Saturday": {
+      "10:30-11:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Vaishali Jikar",
+        "subject": "Social Networks (Elective VI)"
+      },
+      "11:30-12:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Devendra Dandekar",
+        "subject": "Blockchain and its Applications (Elective VII)"
+      },
+      "12:30-13:30": {
+        "Batch1": {
+          "lecture_type": "Practical",
+          "professor": "prof. Nikita Vairagade",
+          "subject": "Industry Project/Project"
+        },
+        "Batch2": {
+          "lecture_type": "Practical",
+          "professor": "prof. Disha Deotale",
+          "subject": "Industry Project/Project"
+        }
+      },
+      "13:30-14:00": {
+        "batch": "All",
+        "lecture_type": "Recess",
+        "professor": "Recess",
+        "subject": "Recess"
+      }
+    },
+    "Thursday": {
+      "10:30-11:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Vaishali Jikar",
+        "subject": "Social Networks (Elective VI)"
+      },
+      "11:30-12:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Devendra Dandekar",
+        "subject": "Blockchain and its Applications (Elective VII)"
+      },
+      "12:30-13:30": {
+        "Batch1": {
+          "lecture_type": "Practical",
+          "professor": "prof. Nikita Vairagade",
+          "subject": "Industry Project/Project"
+        },
+        "Batch2": {
+          "lecture_type": "Practical",
+          "professor": "prof. Disha Deotale",
+          "subject": "Industry Project/Project"
+        }
+      },
+      "13:30-14:00": {
+        "batch": "All",
+        "lecture_type": "Recess",
+        "professor": "Recess",
+        "subject": "Recess"
+      }
+    },
+    "Tuesday": {
+      "10:30-11:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Vaishali Jikar",
+        "subject": "Social Networks (Elective VI)"
+      },
+      "11:30-12:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Devendra Dandekar",
+        "subject": "Blockchain and its Applications (Elective VII)"
+      },
+      "12:30-13:30": {
+        "Batch1": {
+          "lecture_type": "Practical",
+          "professor": "prof. Nikita Vairagade",
+          "subject": "Industry Project/Project"
+        },
+        "Batch2": {
+          "lecture_type": "Practical",
+          "professor": "prof. Disha Deotale",
+          "subject": "Industry Project/Project"
+        }
+      },
+      "13:30-14:00": {
+        "batch": "All",
+        "lecture_type": "Recess",
+        "professor": "Recess",
+        "subject": "Recess"
+      }
+    },
+    "Wednesday": {
+      "10:30-11:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Vaishali Jikar",
+        "subject": "Social Networks (Elective VI)"
+      },
+      "11:30-12:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Devendra Dandekar",
+        "subject": "Blockchain and its Applications (Elective VII)"
+      },
+      "12:30-13:30": {
+        "Batch1": {
+          "lecture_type": "Practical",
+          "professor": "prof. Nikita Vairagade",
+          "subject": "Industry Project/Project"
+        },
+        "Batch2": {
+          "lecture_type": "Practical",
+          "professor": "prof. Disha Deotale",
+          "subject": "Industry Project/Project"
+        }
+      },
+      "13:30-14:00": {
+        "batch": "All",
+        "lecture_type": "Recess",
+        "professor": "Recess",
+        "subject": "Recess"
+      }
+    }
+  },
+  "Fourth": {
+    "Friday": {
+      "10:30-11:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Nikita Vairagade",
+        "subject": "Computer Networks"
+      },
+      "11:30-12:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Ashmita Ghongade",
+        "subject": "Data Structure and Program Design"
+      },
+      "12:30-13:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Priya Taywade",
+        "subject": "Discrete Mathematics and Graph Theory"
+      },
+      "13:30-14:00": {
+        "batch": "All",
+        "lecture_type": "Recess",
+        "professor": "Recess",
+        "subject": "Recess"
+      }
+    },
+    "Monday": {
+      "10:30-11:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Vaishali Jikar",
+        "subject": "Theory of Computation"
+      },
+      "11:30-12:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Priya Taywade",
+        "subject": "Discrete Mathematics and Graph Theory"
+      },
+      "12:30-13:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Ashmita Ghongade",
+        "subject": "Data Structure and Program Design"
+      },
+      "13:30-14:00": {
+        "batch": "All",
+        "lecture_type": "Recess",
+        "professor": "Recess",
+        "subject": "Recess"
+      },
+      "14:00-15:00": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Nikita Vairagade",
+        "subject": "Computer Networks"
+      },
+      "15:00-16:00": {
+        "Batch1": {
+          "lecture_type": "Practical",
+          "professor": "prof. Ashmita Ghongade",
+          "subject": "Data Structure and Program Design Lab"
+        },
+        "Batch2": {
+          "lecture_type": "Practical",
+          "professor": "prof. Chandan Sawarkar",
+          "subject": "Database Managements Systems Lab"
+        }
+      },
+      "16:00-17:00": {
+        "Batch1": {
+          "lecture_type": "Practical",
+          "professor": "prof. Ashmita Ghongade",
+          "subject": "Data Structure and Program Design Lab"
+        },
+        "Batch2": {
+          "lecture_type": "Practical",
+          "professor": "prof. Chandan Sawarkar",
+          "subject": "Database Managements Systems Lab"
+        }
+      }
+    },
+    "Saturday": {
+      "10:30-11:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Devendra Dandekar",
+        "subject": "System Programming"
+      },
+      "11:30-12:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Chandan Sawarkar",
+        "subject": "Database Managements Systems"
+      },
+      "12:30-13:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Vaishali Jikar",
+        "subject": "Theory of Computation"
+      },
+      "13:30-14:00": {
+        "batch": "All",
+        "lecture_type": "Recess",
+        "professor": "Recess",
+        "subject": "Recess"
+      }
+    },
+    "Thursday": {
+      "10:30-11:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Chandan Sawarkar",
+        "subject": "Database Managements Systems"
+      },
+      "11:30-12:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Devendra Dandekar",
+        "subject": "System Programming"
+      },
+      "12:30-13:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Vaishali Jikar",
+        "subject": "Theory of Computation"
+      },
+      "13:30-14:00": {
+        "batch": "All",
+        "lecture_type": "Recess",
+        "professor": "Recess",
+        "subject": "Recess"
+      },
+      "14:00-15:00": {
+        "Batch1": {
+          "lecture_type": "Practical",
+          "professor": "prof. Disha Deotale",
+          "subject": "Computer Workshop-II (Python)"
+        },
+        "Batch2": {
+          "lecture_type": "Practical",
+          "professor": "prof. Devendra Dandekar",
+          "subject": "Internship"
+        }
+      },
+      "15:00-16:00": {
+        "Batch1": {
+          "lecture_type": "Practical",
+          "professor": "prof. Disha Deotale",
+          "subject": "Computer Workshop-II (Python)"
+        },
+        "Batch2": {
+          "lecture_type": "Practical",
+          "professor": "prof. Devendra Dandekar",
+          "subject": "Internship"
+        }
+      }
+    },
+    "Tuesday": {
+      "10:30-11:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Devendra Dandekar",
+        "subject": "System Programming"
+      },
+      "11:30-12:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Chandan Sawarkar",
+        "subject": "Database Managements Systems"
+      },
+      "12:30-13:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Vaishali Jikar",
+        "subject": "Theory of Computation"
+      },
+      "13:30-14:00": {
+        "batch": "All",
+        "lecture_type": "Recess",
+        "professor": "Recess",
+        "subject": "Recess"
+      },
+      "14:00-15:00": {
+        "Batch1": {
+          "lecture_type": "Practical",
+          "professor": "prof. Disha Deotale",
+          "subject": "Computer Workshop-II (Python)"
+        },
+        "Batch2": {
+          "lecture_type": "Practical",
+          "professor": "prof. Devendra Dandekar",
+          "subject": "Internship"
+        }
+      },
+      "15:00-16:00": {
+        "Batch1": {
+          "lecture_type": "Practical",
+          "professor": "prof. Disha Deotale",
+          "subject": "Computer Workshop-II (Python)"
+        },
+        "Batch2": {
+          "lecture_type": "Practical",
+          "professor": "prof. Devendra Dandekar",
+          "subject": "Internship"
+        }
+      }
+    },
+    "Wednesday": {
+      "10:30-11:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Ashmita Ghongade",
+        "subject": "Data Structure and Program Design"
+      },
+      "11:30-12:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Priya Taywade",
+        "subject": "Discrete Mathematics and Graph Theory"
+      },
+      "12:30-13:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Nikita Vairagade",
+        "subject": "Computer Networks"
+      },
+      "13:30-14:00": {
+        "batch": "All",
+        "lecture_type": "Recess",
+        "professor": "Recess",
+        "subject": "Recess"
+      },
+      "14:00-15:00": {
+        "Batch1": {
+          "lecture_type": "Practical",
+          "professor": "prof. Ashmita Ghongade",
+          "subject": "Data Structure and Program Design Lab"
+        },
+        "Batch2": {
+          "lecture_type": "Practical",
+          "professor": "prof. Chandan Sawarkar",
+          "subject": "Database Managements Systems Lab"
+        }
+      },
+      "15:00-16:00": {
+        "Batch1": {
+          "lecture_type": "Practical",
+          "professor": "prof. Ashmita Ghongade",
+          "subject": "Data Structure and Program Design Lab"
+        },
+        "Batch2": {
+          "lecture_type": "Practical",
+          "professor": "prof. Chandan Sawarkar",
+          "subject": "Database Managements Systems Lab"
+        }
+      }
+    }
+  },
+  "Sixth": {
+    "Friday": {
+      "10:30-11:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Vaishali Jikar",
+        "subject": "Compiler Design"
+      },
+      "11:30-12:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "TBD",
+        "subject": "Open Elective-I"
+      },
+      "12:30-13:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Devendra Dandekar",
+        "subject": "Distributed Operating Systems (Elective-III)"
+      },
+      "13:30-14:00": {
+        "batch": "All",
+        "lecture_type": "Recess",
+        "professor": "Recess",
+        "subject": "Recess"
+      }
+    },
+    "Monday": {
+      "10:30-11:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Vaishali Jikar",
+        "subject": "Compiler Design"
+      },
+      "11:30-12:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Chandan Sawarkar",
+        "subject": "Cluster and Cloud Computing (Elective-II)"
+      },
+      "12:30-13:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Devendra Dandekar",
+        "subject": "Distributed Operating Systems (Elective-III)"
+      },
+      "13:30-14:00": {
+        "batch": "All",
+        "lecture_type": "Recess",
+        "professor": "Recess",
+        "subject": "Recess"
+      },
+      "14:00-15:00": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Ashmita Ghongade",
+        "subject": "Economics of IT Industry"
+      },
+      "15:00-16:00": {
+        "Batch1": {
+          "lecture_type": "Practical",
+          "professor": "prof. Vaishali Jikar",
+          "subject": "Compiler Design -Lab"
+        },
+        "Batch2": {
+          "lecture_type": "Practical",
+          "professor": "prof. Nikita Vairagade",
+          "subject": "Professional Skills Lab II"
+        }
+      },
+      "16:00-17:00": {
+        "Batch1": {
+          "lecture_type": "Practical",
+          "professor": "prof. Vaishali Jikar",
+          "subject": "Compiler Design -Lab"
+        },
+        "Batch2": {
+          "lecture_type": "Practical",
+          "professor": "prof. Nikita Vairagade",
+          "subject": "Professional Skills Lab II"
+        }
+      }
+    },
+    "Saturday": {
+      "10:30-11:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Chandan Sawarkar",
+        "subject": "Cluster and Cloud Computing (Elective-II)"
+      },
+      "11:30-12:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Ashmita Ghongade",
+        "subject": "Economics of IT Industry"
+      },
+      "12:30-13:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Vaishali Jikar",
+        "subject": "Compiler Design"
+      },
+      "13:30-14:00": {
+        "batch": "All",
+        "lecture_type": "Recess",
+        "professor": "Recess",
+        "subject": "Recess"
+      }
+    },
+    "Thursday": {
+      "10:30-11:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Vaishali Jikar",
+        "subject": "Compiler Design"
+      },
+      "11:30-12:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Chandan Sawarkar",
+        "subject": "Cluster and Cloud Computing (Elective-II)"
+      },
+      "12:30-13:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Devendra Dandekar",
+        "subject": "Distributed Operating Systems (Elective-III)"
+      },
+      "13:30-14:00": {
+        "batch": "All",
+        "lecture_type": "Recess",
+        "professor": "Recess",
+        "subject": "Recess"
+      },
+      "14:00-15:00": {
+        "Batch1": {
+          "lecture_type": "Practical",
+          "professor": "prof. Chandan Sawarkar",
+          "subject": "Hardware Lab"
+        },
+        "Batch2": {
+          "lecture_type": "Practical",
+          "professor": "prof. Devendra Dandekar",
+          "subject": "Mini Project"
+        }
+      },
+      "15:00-16:00": {
+        "Batch1": {
+          "lecture_type": "Practical",
+          "professor": "prof. Chandan Sawarkar",
+          "subject": "Hardware Lab"
+        },
+        "Batch2": {
+          "lecture_type": "Practical",
+          "professor": "prof. Devendra Dandekar",
+          "subject": "Mini Project"
+        }
+      }
+    },
+    "Tuesday": {
+      "10:30-11:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "TBD",
+        "subject": "Open Elective-I"
+      },
+      "11:30-12:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Ashmita Ghongade",
+        "subject": "Economics of IT Industry"
+      },
+      "12:30-13:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Vaishali Jikar",
+        "subject": "Compiler Design"
+      },
+      "13:30-14:00": {
+        "batch": "All",
+        "lecture_type": "Recess",
+        "professor": "Recess",
+        "subject": "Recess"
+      },
+      "14:00-15:00": {
+        "Batch1": {
+          "lecture_type": "Practical",
+          "professor": "prof. Chandan Sawarkar",
+          "subject": "Hardware Lab"
+        },
+        "Batch2": {
+          "lecture_type": "Practical",
+          "professor": "prof. Devendra Dandekar",
+          "subject": "Mini Project"
+        }
+      },
+      "15:00-16:00": {
+        "Batch1": {
+          "lecture_type": "Practical",
+          "professor": "prof. Chandan Sawarkar",
+          "subject": "Hardware Lab"
+        },
+        "Batch2": {
+          "lecture_type": "Practical",
+          "professor": "prof. Devendra Dandekar",
+          "subject": "Mini Project"
+        }
+      }
+    },
+    "Wednesday": {
+      "10:30-11:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Chandan Sawarkar",
+        "subject": "Cluster and Cloud Computing (Elective-II)"
+      },
+      "11:30-12:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "prof. Devendra Dandekar",
+        "subject": "Distributed Operating Systems (Elective-III)"
+      },
+      "12:30-13:30": {
+        "batch": "All",
+        "lecture_type": "Theory",
+        "professor": "TBD",
+        "subject": "Open Elective-I"
+      },
+      "13:30-14:00": {
+        "batch": "All",
+        "lecture_type": "Recess",
+        "professor": "Recess",
+        "subject": "Recess"
+      },
+      "14:00-15:00": {
+        "Batch1": {
+          "lecture_type": "Practical",
+          "professor": "prof. Vaishali Jikar",
+          "subject": "Compiler Design -Lab"
+        },
+        "Batch2": {
+          "lecture_type": "Practical",
+          "professor": "prof. Nikita Vairagade",
+          "subject": "Professional Skills Lab II"
+        }
+      },
+      "15:00-16:00": {
+        "Batch1": {
+          "lecture_type": "Practical",
+          "professor": "prof. Vaishali Jikar",
+          "subject": "Compiler Design -Lab"
+        },
+        "Batch2": {
+          "lecture_type": "Practical",
+          "professor": "prof. Nikita Vairagade",
+          "subject": "Professional Skills Lab II"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ header.department }} - Time Table</title>
+</head>
+<body>
+    <div class="page-container">
+        <div class="header-block">
+            <div class="header-main">
+                <div><b>{{ header.college }}</b></div>
+                <div><b>{{ header.department }}</b></div>
+                <div><b>{{ header.session }}</b></div>
+            </div>
+            <div class="wef-text">{{ header.wef }}</div>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <colgroup>
+                    <col class="day-col">
+                    <col class="sem-col">
+                    {% for _ in time_slots_display %}
+                        <col class="slot-col">
+                    {% endfor %}
+                </colgroup>
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Sem</th>
+                        {% for slot_display_name in time_slots_display %}
+                            <th>{{ slot_display_name }}</th>
+                        {% endfor %}
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for day_disp in days_order_display %}
+                        {% for sem_disp in semesters_order_display %}
+                            <tr>
+                                {% if loop.first %} {# Vertical Day cell for the first semester of this day #}
+                                    <td rowspan="{{ num_semesters }}" class="day-cell">
+                                        {% for char_code in day_disp %}
+                                            {{ char_code }}<br>
+                                        {% endfor %}
+                                    </td>
+                                {% endif %}
+
+                                <td class="sem-cell">{{ sem_disp }}</td>
+
+                                {# Iterate using JSON keys to fetch data, but display headers are from time_slots_display #}
+                                {% for slot_json_key in time_slots_keys %}
+                                    {% set entry = timetable_processed.get(sem_disp, {}).get(day_disp, {}).get(slot_json_key) %}
+
+                                    {% if entry and not entry.get('spanned') %}
+                                        <td colspan="{{ entry.colspan | default(1) }}" class="data-cell">
+                                            {% if entry.subject is defined and entry.subject is not none %}
+                                                {# Check for Batch1/Batch2 structure #}
+                                                {% if entry.batch1 %}
+                                                    <div class="batch-entry">
+                                                        B1: {{ entry.batch1.subject | replace('\n', '<br>') | safe }}
+                                                        {% set prof1_text = entry.batch1.professor | default('') %}
+                                                        {% if prof1_text and prof1_text.strip() and prof1_text.lower() != 'tbd' %}
+                                                            {% set prof1_initials = prof1_text.split('(')[-1].split(')')[0].strip().upper() if '(' in prof1_text and ')' in prof1_text else prof1_text[:3].upper() %}
+                                                            <br>({{ prof1_initials }})
+                                                        {% endif %}
+                                                    </div>
+                                                    {% if entry.batch2 %}
+                                                        <hr class="batch-separator">
+                                                        <div class="batch-entry">
+                                                            B2: {{ entry.batch2.subject | replace('\n', '<br>') | safe }}
+                                                            {% set prof2_text = entry.batch2.professor | default('') %}
+                                                            {% if prof2_text and prof2_text.strip() and prof2_text.lower() != 'tbd' %}
+                                                                {% set prof2_initials = prof2_text.split('(')[-1].split(')')[0].strip().upper() if '(' in prof2_text and ')' in prof2_text else prof2_text[:3].upper() %}
+                                                                <br>({{ prof2_initials }})
+                                                            {% endif %}
+                                                        </div>
+                                                    {% endif %}
+                                                {% else %} {# Single entry (All batch or no batch structure) #}
+                                                    {{ entry.subject | replace('\n', '<br>') | safe }}
+                                                    {% set prof_text = entry.professor | default('') %}
+                                                    {% if prof_text and prof_text.strip() and prof_text.lower() not in ['recess', 'tbd', ''] %}
+                                                        {% set prof_initials = prof_text.split('(')[-1].split(')')[0].strip().upper() if '(' in prof_text and ')' in prof_text else prof_text[:3].upper() %}
+                                                         <br>({{ prof_initials }})
+                                                    {% endif %}
+                                                {% endif %}
+                                            {% else %}
+                                                  {# Entry exists but subject is null/undefined #}
+                                            {% endif %}
+                                        </td>
+                                    {% elif not entry %}
+                                        <td class="data-cell empty-cell"> </td>
+                                    {% endif %}
+                                    {# If entry.get('spanned') is true, render nothing for this td #}
+                                {% endfor %} {# slot loop #}
+                            </tr>
+                        {% endfor %} {# sem loop #}
+                    {% endfor %} {# day loop #}
+                </tbody>
+            </table>
+        </div>
+
+        <div class="footer">
+            <div class="faculty-list">
+                <b>{{ footer.faculty_list_text }}</b>
+            </div>
+            <div class="signatures">
+                <div class="signature-block">{{ footer.incharge }}</div>
+                <div class="signature-block">{{ footer.hod }}</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,390 @@
+{
+  "Fourth": {
+    "Monday": [
+      {
+        "name": "Theory of Computation",
+        "type": "L",
+        "prof": "prof. Vaishali Jikar"
+      },
+      null,
+      {
+        "name": "Computer Networks",
+        "type": "L",
+        "prof": "prof. Nikita Vairagade"
+      },
+      null,
+      {
+        "name": "Database Managements Systems Lab",
+        "type": "P1",
+        "prof": "prof. Chandan Sawarkar"
+      },
+      {
+        "name": "Database Managements Systems Lab",
+        "type": "P2",
+        "prof": "prof. Chandan Sawarkar"
+      },
+      {
+        "name": "Data Structure and Program Design",
+        "type": "T",
+        "prof": "prof. Ashmita Ghongade"
+      }
+    ],
+    "Tuesday": [
+      {
+        "name": "System Programming",
+        "type": "L",
+        "prof": "prof. Devendra Dandekar"
+      },
+      null,
+      {
+        "name": "Theory of Computation",
+        "type": "L",
+        "prof": "prof. Vaishali Jikar"
+      },
+      null,
+      {
+        "name": "Discrete Mathematics and Graph Theory",
+        "type": "L",
+        "prof": "prof. Priya Taywade"
+      },
+      {
+        "name": "Data Structure and Program Design",
+        "type": "L",
+        "prof": "prof. Ashmita Ghongade"
+      },
+      {
+        "name": "Database Managements Systems",
+        "type": "L",
+        "prof": "prof. Chandan Sawarkar"
+      }
+    ],
+    "Wednesday": [
+      null,
+      {
+        "name": "Computer Networks",
+        "type": "L",
+        "prof": "prof. Nikita Vairagade"
+      },
+      {
+        "name": "System Programming",
+        "type": "L",
+        "prof": "prof. Devendra Dandekar"
+      },
+      null,
+      {
+        "name": "Discrete Mathematics and Graph Theory",
+        "type": "T",
+        "prof": "prof. Priya Taywade"
+      },
+      {
+        "name": "Internship",
+        "type": "P1",
+        "prof": "prof. Devendra Dandekar"
+      },
+      {
+        "name": "Internship",
+        "type": "P2",
+        "prof": "prof. Devendra Dandekar"
+      }
+    ],
+    "Thursday": [
+      {
+        "name": "Database Managements Systems",
+        "type": "L",
+        "prof": "prof. Chandan Sawarkar"
+      },
+      {
+        "name": "Discrete Mathematics and Graph Theory",
+        "type": "L",
+        "prof": "prof. Priya Taywade"
+      },
+      null,
+      null,
+      {
+        "name": "Data Structure and Program Design",
+        "type": "L",
+        "prof": "prof. Ashmita Ghongade"
+      },
+      null,
+      {
+        "name": "Theory of Computation",
+        "type": "T",
+        "prof": "prof. Vaishali Jikar"
+      }
+    ],
+    "Friday": [
+      {
+        "name": "Data Structure and Program Design",
+        "type": "L",
+        "prof": "prof. Ashmita Ghongade"
+      },
+      {
+        "name": "Data Structure and Program Design Lab",
+        "type": "P1",
+        "prof": "prof. Ashmita Ghongade"
+      },
+      {
+        "name": "Data Structure and Program Design Lab",
+        "type": "P2",
+        "prof": "prof. Ashmita Ghongade"
+      },
+      null,
+      {
+        "name": "Theory of Computation",
+        "type": "L",
+        "prof": "prof. Vaishali Jikar"
+      },
+      null,
+      {
+        "name": "Discrete Mathematics and Graph Theory",
+        "type": "L",
+        "prof": "prof. Priya Taywade"
+      }
+    ],
+    "Saturday": [
+      {
+        "name": "Computer Workshop-II (Python)",
+        "type": "P1",
+        "prof": "prof. Disha Deotale"
+      },
+      {
+        "name": "Computer Workshop-II (Python)",
+        "type": "P2",
+        "prof": "prof. Disha Deotale"
+      },
+      null,
+      null,
+      {
+        "name": "System Programming",
+        "type": "L",
+        "prof": "prof. Devendra Dandekar"
+      },
+      {
+        "name": "Database Managements Systems",
+        "type": "L",
+        "prof": "prof. Chandan Sawarkar"
+      },
+      {
+        "name": "Computer Networks",
+        "type": "L",
+        "prof": "prof. Nikita Vairagade"
+      }
+    ]
+  },
+  "Sixth": {
+    "Monday": [
+      null,
+      {
+        "name": "Mini Project",
+        "type": "P1",
+        "prof": "prof. Devendra Dandekar"
+      },
+      {
+        "name": "Mini Project",
+        "type": "P2",
+        "prof": "prof. Devendra Dandekar"
+      },
+      null,
+      null,
+      {
+        "name": "Compiler Design -Lab",
+        "type": "P1",
+        "prof": "prof. Vaishali Jikar"
+      },
+      {
+        "name": "Compiler Design -Lab",
+        "type": "P2",
+        "prof": "prof. Vaishali Jikar"
+      }
+    ],
+    "Tuesday": [
+      {
+        "name": "Compiler Design",
+        "type": "L",
+        "prof": "prof. Vaishali Jikar"
+      },
+      {
+        "name": "Elective-II",
+        "type": "L",
+        "prof": "prof. Chandan Sawarkar"
+      },
+      null,
+      null,
+      {
+        "name": "Elective-III",
+        "type": "L",
+        "prof": "prof. Devendra Dandekar"
+      },
+      {
+        "name": "Mini Project",
+        "type": "P1",
+        "prof": "prof. Devendra Dandekar"
+      },
+      {
+        "name": "Mini Project",
+        "type": "P2",
+        "prof": "prof. Devendra Dandekar"
+      }
+    ],
+    "Wednesday": [
+      {
+        "name": "Open Elective-I",
+        "type": "L",
+        "prof": "Placeholder_Six_Open"
+      },
+      null,
+      {
+        "name": "Elective-II",
+        "type": "L",
+        "prof": "prof. Chandan Sawarkar"
+      },
+      null,
+      null,
+      {
+        "name": "Compiler Design",
+        "type": "L",
+        "prof": "prof. Vaishali Jikar"
+      },
+      null
+    ],
+    "Thursday": [
+      {
+        "name": "Compiler Design",
+        "type": "L",
+        "prof": "prof. Vaishali Jikar"
+      },
+      {
+        "name": "Economics of IT Industry",
+        "type": "L",
+        "prof": "prof. Ashmita Ghongade"
+      },
+      {
+        "name": "Elective-II",
+        "type": "L",
+        "prof": "prof. Chandan Sawarkar"
+      },
+      null,
+      {
+        "name": "Hardware Lab",
+        "type": "P1",
+        "prof": "prof. Chandan Sawarkar"
+      },
+      {
+        "name": "Hardware Lab",
+        "type": "P2",
+        "prof": "prof. Chandan Sawarkar"
+      },
+      {
+        "name": "Elective-III",
+        "type": "L",
+        "prof": "prof. Devendra Dandekar"
+      }
+    ],
+    "Friday": [
+      {
+        "name": "Open Elective-I",
+        "type": "L",
+        "prof": "Placeholder_Six_Open"
+      },
+      {
+        "name": "Elective-III",
+        "type": "L",
+        "prof": "prof. Devendra Dandekar"
+      },
+      {
+        "name": "Compiler Design",
+        "type": "L",
+        "prof": "prof. Vaishali Jikar"
+      },
+      null,
+      {
+        "name": "Mini Project",
+        "type": "P1",
+        "prof": "prof. Devendra Dandekar"
+      },
+      {
+        "name": "Mini Project",
+        "type": "P2",
+        "prof": "prof. Devendra Dandekar"
+      },
+      null
+    ],
+    "Saturday": [
+      null,
+      null,
+      null,
+      null,
+      {
+        "name": "Economics of IT Industry",
+        "type": "L",
+        "prof": "prof. Ashmita Ghongade"
+      },
+      {
+        "name": "Professional Skills Lab II",
+        "type": "P1",
+        "prof": "prof. Nikita Vairagade"
+      },
+      {
+        "name": "Open Elective-I",
+        "type": "L",
+        "prof": "Placeholder_Six_Open"
+      }
+    ]
+  },
+  "Eighth": {
+    "Monday": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "Tuesday": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "Wednesday": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "Thursday": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "Friday": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "Saturday": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+--- Generated Timetable ---
+
+--- Timetable for Semester: Fourth ---
+Time Slot         Monday                   Tuesday                  Wednesday                Thursday                 Friday                   Saturday                 
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+10:30–11:30       Theory of Computation - L (prof. Vaishali Jikar)System Programming - L (prof. Devendra Dandekar)---                      Database Managements Systems - L (prof. Chandan Sawarkar)Data Structure and Program Design - L (prof. Ashmita Ghongade)Computer Workshop-II (Python) - P1 (prof. Disha Deotale)
+11:30–12:30       ---                      ---                      Computer Networks - L (prof. Nikita Vairagade)Discrete Mathematics and Graph Theory - L (prof. Priya Taywade)Data Structure and Program Design Lab - P1 (prof. Ashmita Ghongade)Computer Workshop-II (Python) - P2 (prof. Disha Deotale)
+12:30–1:30        Computer Networks - L (prof. Nikita Vairagade)Theory of Computation - L (prof. Vaishali Jikar)System Programming - L (prof. Devendra Dandekar)---                      Data Structure and Program Design Lab - P2 (prof. Ashmita Ghongade)---                      
+1:30–2:00 (Recess)--- RECESS ---           --- RECESS ---           --- RECESS ---           --- RECESS ---           --- RECESS ---           --- RECESS ---           
+2:00–3:00         Database Managements Systems Lab - P1 (prof. Chandan Sawarkar)Discrete Mathematics and Graph Theory - L (prof. Priya Taywade)Discrete Mathematics and Graph Theory - T (prof. Priya Taywade)Data Structure and Program Design - L (prof. Ashmita Ghongade)Theory of Computation - L (prof. Vaishali Jikar)System Programming - L (prof. Devendra Dandekar)
+3:00–4:00         Database Managements Systems Lab - P2 (prof. Chandan Sawarkar)Data Structure and Program Design - L (prof. Ashmita Ghongade)Internship - P1 (prof. Devendra Dandekar)---                      ---                      Database Managements Systems - L (prof. Chandan Sawarkar)
+4:00–5:00         Data Structure and Program Design - T (prof. Ashmita Ghongade)Database Managements Systems - L (prof. Chandan Sawarkar)Internship - P2 (prof. Devendra Dandekar)Theory of Computation - T (prof. Vaishali Jikar)Discrete Mathematics and Graph Theory - L (prof. Priya Taywade)Computer Networks - L (prof. Nikita Vairagade)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+--- Timetable for Semester: Sixth ---
+Time Slot         Monday                   Tuesday                  Wednesday                Thursday                 Friday                   Saturday                 
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+10:30–11:30       ---                      Compiler Design - L (prof. Vaishali Jikar)Open Elective-I - L (Placeholder_Six_Open)Compiler Design - L (prof. Vaishali Jikar)Open Elective-I - L (Placeholder_Six_Open)---                      
+11:30–12:30       Mini Project - P1 (prof. Devendra Dandekar)Elective-II - L (prof. Chandan Sawarkar)---                      Economics of IT Industry - L (prof. Ashmita Ghongade)Elective-III - L (prof. Devendra Dandekar)---                      
+12:30–1:30        Mini Project - P2 (prof. Devendra Dandekar)---                      Elective-II - L (prof. Chandan Sawarkar)Elective-II - L (prof. Chandan Sawarkar)Compiler Design - L (prof. Vaishali Jikar)---                      
+1:30–2:00 (Recess)--- RECESS ---           --- RECESS ---           --- RECESS ---           --- RECESS ---           --- RECESS ---           --- RECESS ---           
+2:00–3:00         ---                      Elective-III - L (prof. Devendra Dandekar)---                      Hardware Lab - P1 (prof. Chandan Sawarkar)Mini Project - P1 (prof. Devendra Dandekar)Economics of IT Industry - L (prof. Ashmita Ghongade)
+3:00–4:00         Compiler Design -Lab - P1 (prof. Vaishali Jikar)Mini Project - P1 (prof. Devendra Dandekar)Compiler Design - L (prof. Vaishali Jikar)Hardware Lab - P2 (prof. Chandan Sawarkar)Mini Project - P2 (prof. Devendra Dandekar)Professional Skills Lab II - P1 (prof. Nikita Vairagade)
+4:00–5:00         Compiler Design -Lab - P2 (prof. Vaishali Jikar)Mini Project - P2 (prof. Devendra Dandekar)---                      Elective-III - L (prof. Devendra Dandekar)---                      Open Elective-I - L (Placeholder_Six_Open)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+--- Timetable for Semester: Eighth ---
+Time Slot         Monday                   Tuesday                  Wednesday                Thursday                 Friday                   Saturday                 
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+10:30–11:30       ---                      ---                      ---                      ---                      ---                      ---                      
+11:30–12:30       ---                      ---                      ---                      ---                      ---                      ---                      
+12:30–1:30        ---                      ---                      ---                      ---                      ---                      ---                      
+1:30–2:00 (Recess)--- RECESS ---           --- RECESS ---           --- RECESS ---           --- RECESS ---           --- RECESS ---           --- RECESS ---           
+2:00–3:00         ---                      ---                      ---                      ---                      ---                      ---                      
+3:00–4:00         ---                      ---                      ---                      ---                      ---                      ---                      
+4:00–5:00         ---                      ---                      ---                      ---                      ---                      ---                      
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------

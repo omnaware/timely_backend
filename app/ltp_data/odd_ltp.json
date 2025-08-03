@@ -1,0 +1,209 @@
+{
+  "sem_3": {
+    "semester": "Third",
+    "subjects": [
+      {
+        "name": "BSC:Applied Mathematics - III",
+        "lectures": 3,
+        "tutorials": 1,
+        "practicals": 0,
+        "category": "BSC",
+        "type": "Theory"
+      },
+      {
+        "name": "PCC: Object Oriented Programming with Java",
+        "lectures": 3,
+        "tutorials": 1,
+        "practicals": 0,
+        "category": "PCC",
+        "type": "Theory"
+      },
+      {
+        "name": "PCC: Operating System",
+        "lectures": 3,
+        "tutorials": 0,
+        "practicals": 0,
+        "category": "PCC",
+        "type": "Theory"
+      },
+      {
+        "name": "PCC: Computer Architecture & Digital System",
+        "lectures": 3,
+        "tutorials": 1,
+        "practicals": 0,
+        "category": "PCC",
+        "type": "Theory"
+      },
+      {
+        "name": "PCC: Ethics in IT",
+        "lectures": 3,
+        "tutorials": 0,
+        "practicals": 0,
+        "category": "PCC",
+        "type": "Theory"
+      },
+      {
+        "name": "PCC: Object Oriented Programming with Java Lab",
+        "lectures": 0,
+        "tutorials": 0,
+        "practicals": 2,
+        "category": "PCC",
+        "type": "Lab"
+      },
+      {
+        "name": "PCC: Operating System Lab",
+        "lectures": 0,
+        "tutorials": 0,
+        "practicals": 2,
+        "category": "PCC",
+        "type": "Lab"
+      },
+      {
+        "name": "PCC: Computer Workshop-I Lab",
+        "lectures": 0,
+        "tutorials": 0,
+        "practicals": 2,
+        "category": "PCC",
+        "type": "Lab"
+      },
+      {
+        "name": "HSMC: Universal Human Values",
+        "lectures": 2,
+        "tutorials": 0,
+        "practicals": 0,
+        "category": "HSMC",
+        "type": "Theory"
+      }
+    ]
+  },
+  "sem_5": {
+    "semester": "Fifth",
+    "subjects": [
+      {
+        "name": "Artificial Intelligence",
+        "lectures": 3,
+        "tutorials": 1,
+        "practicals": 0,
+        "category": "PCC-CS",
+        "type": "Theory"
+      },
+      {
+        "name": "Artificial Intelligence-Lab",
+        "lectures": 0,
+        "tutorials": 0,
+        "practicals": 2,
+        "category": "PCC-CS",
+        "type": "Lab"
+      },
+      {
+        "name": "Design & Analysis of Algorithms",
+        "lectures": 3,
+        "tutorials": 1,
+        "practicals": 0,
+        "category": "PCC-CS",
+        "type": "Theory"
+      },
+      {
+        "name": "Design & Analysis of Algorithms -Lab",
+        "lectures": 0,
+        "tutorials": 0,
+        "practicals": 2,
+        "category": "PCC-CS",
+        "type": "Lab"
+      },
+      {
+        "name": "Software Engineering & Project Management",
+        "lectures": 3,
+        "tutorials": 0,
+        "practicals": 0,
+        "category": "PCC-CS",
+        "type": "Theory"
+      },
+      {
+        "name": "Elective-I",
+        "lectures": 3,
+        "tutorials": 0,
+        "practicals": 0,
+        "category": "PEC-CS",
+        "type": "Theory"
+      },
+      {
+        "name": "Effective Technical Communication",
+        "lectures": 2,
+        "tutorials": 0,
+        "practicals": 0,
+        "category": "HSMC",
+        "type": "Theory"
+      },
+      {
+        "name": "Profesional Skills Lab I",
+        "lectures": 0,
+        "tutorials": 0,
+        "practicals": 2,
+        "category": "ESC",
+        "type": "Lab"
+      }
+    ]
+  },
+  "sem_7": {
+    "semester": "Seventh",
+    "subjects": [
+      {
+        "name": "Cryptography & Network Security",
+        "lectures": 3,
+        "tutorials": 1,
+        "practicals": 0,
+        "category": "Professional Core Course",
+        "type": "Theory"
+      },
+      {
+        "name": "Cryptography & Network Security",
+        "lectures": 0,
+        "tutorials": 0,
+        "practicals": 2,
+        "category": "Professional Core Course",
+        "type": "Lab"
+      },
+      {
+        "name": "Program Elective-IV",
+        "lectures": 3,
+        "tutorials": 0,
+        "practicals": 0,
+        "category": "Professional Core Course",
+        "type": "Theory"
+      },
+      {
+        "name": "Program Elective-V",
+        "lectures": 3,
+        "tutorials": 0,
+        "practicals": 0,
+        "category": "Professional Core Course",
+        "type": "Theory"
+      },
+      {
+        "name": "Open Elective-II",
+        "lectures": 3,
+        "tutorials": 0,
+        "practicals": 0,
+        "category": "Professional Core Course",
+        "type": "Theory"
+      },
+      {
+        "name": "Project",
+        "lectures": 0,
+        "tutorials": 0,
+        "practicals": 6,
+        "category": "Professional Core Course",
+        "type": "Lab"
+      },
+      {
+        "name": "Research Methodology",
+        "lectures": 2,
+        "tutorials": 0,
+        "practicals": 0,
+        "category": "HSMC",
+        "type": "Theory"
+      }
+    ]
+  }
+}
